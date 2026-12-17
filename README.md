@@ -91,7 +91,7 @@ This loads `checkpoints/<model>_best.pt`, runs it once on the test set, and writ
 
 ## Contributions
 
-- **Valeria**: all parts of the project (data pipeline, both models, training, evaluation, and report).
+- **Thuy Van**: all parts of the project (data pipeline, both models, training, evaluation, and report).
 
 ## References
 
