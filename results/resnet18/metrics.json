@@ -1,0 +1,82 @@
+{
+  "model": "resnet18",
+  "test_accuracy": 0.6715,
+  "test_macro_f1": 0.6588,
+  "test_weighted_f1": 0.6708,
+  "per_class": {
+    "angry": {
+      "precision": 0.5735,
+      "recall": 0.6065,
+      "f1-score": 0.5895,
+      "support": 958.0
+    },
+    "disgust": {
+      "precision": 0.7831,
+      "recall": 0.5856,
+      "f1-score": 0.6701,
+      "support": 111.0
+    },
+    "fear": {
+      "precision": 0.5418,
+      "recall": 0.4941,
+      "f1-score": 0.5169,
+      "support": 1024.0
+    },
+    "happy": {
+      "precision": 0.8683,
+      "recall": 0.8546,
+      "f1-score": 0.8614,
+      "support": 1774.0
+    },
+    "neutral": {
+      "precision": 0.5967,
+      "recall": 0.6756,
+      "f1-score": 0.6337,
+      "support": 1233.0
+    },
+    "sad": {
+      "precision": 0.5557,
+      "recall": 0.5196,
+      "f1-score": 0.5371,
+      "support": 1247.0
+    },
+    "surprise": {
+      "precision": 0.7988,
+      "recall": 0.8075,
+      "f1-score": 0.8031,
+      "support": 831.0
+    }
+  },
+  "top_confusions": [
+    {
+      "true": "sad",
+      "predicted": "neutral",
+      "count": 229,
+      "share_of_true_class": 0.1836
+    },
+    {
+      "true": "fear",
+      "predicted": "sad",
+      "count": 189,
+      "share_of_true_class": 0.1846
+    },
+    {
+      "true": "neutral",
+      "predicted": "sad",
+      "count": 167,
+      "share_of_true_class": 0.1354
+    },
+    {
+      "true": "sad",
+      "predicted": "fear",
+      "count": 146,
+      "share_of_true_class": 0.1171
+    },
+    {
+      "true": "sad",
+      "predicted": "angry",
+      "count": 146,
+      "share_of_true_class": 0.1171
+    }
+  ]
+}
