@@ -1,0 +1,16 @@
+#Dataset
+data/
+*.zip
+
+# Model weights (large binary files)
+*.pt
+*.pth
+checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
